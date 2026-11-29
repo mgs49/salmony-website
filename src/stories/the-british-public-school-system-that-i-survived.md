@@ -146,6 +146,10 @@ I loved it - except for Goddard, our housemaster, who later became Lord Mayor of
 <figcaption>Old Court and the chapel (photo: Azeira, <a href="https://commons.wikimedia.org/wiki/File:Cambridge_Peterhouse_OldCourt.JPG">Wikimedia Commons</a>, public domain)</figcaption>
 </figure>
 
+My Leserbrief (letter to the editor) in the Süddeutsche Zeitung: “Die Privilegien von Oxford und Cambridge”
+
+[<img src="/assets/uploads/2026/11/sz-leserbrief-oxford-cambridge.jpg" class="centre" alt="Leserbrief in the Süddeutsche Zeitung: Die Privilegien von Oxford und Cambridge" loading="lazy" width="558" height="575">](/assets/uploads/2026/11/sz-leserbrief-oxford-cambridge.jpg)
+
 ## Work (Age 21-?)
 
 |   |   |
