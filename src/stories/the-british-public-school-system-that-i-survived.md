@@ -144,11 +144,14 @@ I loved it - except for Goddard, our housemaster, who later became Lord Mayor of
 <figcaption>Old Court and the chapel (photo: Azeira, <a href="https://commons.wikimedia.org/wiki/File:Cambridge_Peterhouse_OldCourt.JPG">Wikimedia Commons</a>, public domain)</figcaption>
 </figure>
 
+On television, I starred in “Gentlemen von der Stange”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland.
+
 ## Work (Age 21-?)
 
 |   |   |
 |---|---|
 | [IBM Germany](http://www.ibm.de/), Stuttgart, Germany | (seen the bad times, seen the good times, …) |
+| Spoke various roles in “Five o’Clock Special”, English-language radio series by Süddeutscher Rundfunk, Stuttgart |  |
 | IBM Science Center, Heidelberg, Germany | (got [blown up by RAF](http://books.google.de/books/about/The_IBM_Heidelberg_Science_Center.html?id=YfqnAgAACAAJ&redir_esc=y)) |
 | [IBM Research](http://www.research.ibm.com/), Zurich/Rüschlikon, Switzerland | (this is where the action is) |
 | Director Innovation Management & Digital Transformation, DG BANK AG, Frankfurt | (later to be [merged](/assets/uploads/2026/09/newmgmt.mp3) into the DZ Bank) |
