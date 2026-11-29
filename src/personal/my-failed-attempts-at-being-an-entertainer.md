@@ -9,6 +9,10 @@ parent:
 templateEngineOverride: md
 ---
 
+## A teacher, aged 7
+
+Playing a teacher at my primary school, the Volksschule in Munich.
+
 ## Wun Tun, the Chinese emperor, in the Boarzell school play
 
 <img src="/assets/uploads/2026/11/boarzell-wun-tun.jpg" class="centre" alt="Michael Salmony in costume as Wun Tun" loading="lazy" width="495" height="700">
@@ -16,6 +20,10 @@ templateEngineOverride: md
 ## Television: “Gentlemen von der Stange”
 
 I starred in “Gentlemen von der Stange”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland. More on [Boarzell](/the-british-public-school-system-that-i-survived/).
+
+## The Bishop of Carlisle at King’s
+
+Playing the Bishop of Carlisle in Shakespeare’s *Richard II* at King’s School, Canterbury.
 
 ## Radio: “Five o’Clock Special”
 
