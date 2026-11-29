@@ -1,0 +1,22 @@
+---
+title: "My failed attempts at being an entertainer"
+layout: page.njk
+section: personal
+permalink: "/personal/my-failed-attempts-at-being-an-entertainer/"
+parent:
+  url: "/personal/"
+  title: "Private"
+templateEngineOverride: md
+---
+
+## Wun Tun, the Chinese emperor, in the Boarzell school play
+
+<img src="/assets/uploads/2026/11/boarzell-wun-tun.jpg" class="centre" alt="Michael Salmony in costume as Wun Tun" loading="lazy" width="495" height="700">
+
+## Television: “Gentlemen von der Stange”
+
+I starred in “Gentlemen von der Stange”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland. More on [Boarzell](/the-british-public-school-system-that-i-survived/).
+
+## Radio: “Five o’Clock Special”
+
+When I started work in Stuttgart, a producer at Süddeutscher Rundfunk was looking for English speakers, so I spoke various roles in “Five o’Clock Special”, an English-language radio series.

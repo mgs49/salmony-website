@@ -21,6 +21,7 @@ description: "What Michael Salmony lusts for, finds fun and curious, reads, watc
 <li><a href="/cookbook/">Mathematician’s Cookbook</a></li>
 <li><a href="/the-explosives-experiment-that-i-survived/">The potato cannon experiment</a></li>
 <li><a href="/personal/the-sand-crawler-competition/">The sand crawler competition</a></li>
+<li><a href="/personal/my-failed-attempts-at-being-an-entertainer/">My failed attempts at being an entertainer</a></li>
 <li><a href="/personal/why-i-like-working-with-technology/">Why I like working with technology</a></li>
 <li><a href="/personal/the-meaning-of-life/">Oh … and also the meaning of life</a></li>
 </ul>
