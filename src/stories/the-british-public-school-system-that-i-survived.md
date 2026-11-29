@@ -104,7 +104,7 @@ Doktor der Naturwissenschaften Dr. rer. nat.
 
 (a scholarship was celebrated with a strawberry tea for the whole school and your name engraved on the board. Mine was only worth £50 a year - probably less than the tea and strawberries for the whole school cost)
 
-On television, I starred in “Gentlemen von der Stange”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland.
+On television, I starred in “[Gentlemen von der Stange](https://www.youtube.com/watch?v=Ng0fOm7wPm4)”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland.
 
 Boarzell later became a language school. All that remains is the [Boarzell group on Facebook](https://www.facebook.com/groups/202377877091151/about/).
 

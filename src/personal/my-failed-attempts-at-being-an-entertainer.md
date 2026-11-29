@@ -19,7 +19,7 @@ Playing a teacher at my primary school, the Volksschule in Munich.
 
 ## Television: “Gentlemen von der Stange”
 
-I starred in “Gentlemen von der Stange”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland. More on [Boarzell](/the-british-public-school-system-that-i-survived/).
+I starred in “[Gentlemen von der Stange](https://www.youtube.com/watch?v=Ng0fOm7wPm4)”, a programme about British education (Boarzell, King’s Canterbury, Eton, Cambridge) made by Westdeutscher Rundfunk, Cologne, and broadcast in Germany and Switzerland. More on [Boarzell](/the-british-public-school-system-that-i-survived/).
 
 ## The Bishop of Carlisle at King’s
 
