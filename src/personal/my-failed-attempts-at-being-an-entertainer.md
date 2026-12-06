@@ -13,9 +13,9 @@ templateEngineOverride: md
 
 Playing a teacher at my primary school, the Volksschule in Munich.
 
-## Wun Tun, the Chinese emperor, in the Boarzell school play
+## The Mandarin Wang-Tung in the Boarzell school play
 
-<img src="/assets/uploads/2026/11/boarzell-wun-tun.jpg" class="centre" alt="Michael Salmony in costume as Wun Tun" loading="lazy" width="495" height="700">
+<img src="/assets/uploads/2026/11/boarzell-wun-tun.jpg" class="centre" alt="Michael Salmony in costume as the Mandarin Wang-Tung" loading="lazy" width="495" height="700">
 
 The play was *Chinese Charm: The Legend of the Willow Pattern*, staged in the garden, with me as the Mandarin Wang-Tung, father of the Princess Mei-Fang. The school magazine called me “the embodiment of pompous self-importance”.
 

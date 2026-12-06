@@ -105,8 +105,8 @@ After my first term, my father wrote about it in the Süddeutsche Zeitung: “Wi
 </figure>
 
 <figure>
-<img src="/assets/uploads/2026/11/boarzell-wun-tun.jpg" alt="Michael Salmony in costume as Wun Tun" loading="lazy" width="495" height="700">
-<figcaption>As Wun Tun in the school play</figcaption>
+<img src="/assets/uploads/2026/11/boarzell-wun-tun.jpg" alt="Michael Salmony in costume as the Mandarin Wang-Tung" loading="lazy" width="495" height="700">
+<figcaption>As the Mandarin Wang-Tung in the school play</figcaption>
 </figure>
 
 </div>
