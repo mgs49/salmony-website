@@ -177,7 +177,7 @@ My Leserbrief (letter to the editor) in the Süddeutsche Zeitung: “Die Privile
 
 <figure>
 <a href="/assets/uploads/2026/12/peterhouse-oar.jpg"><img src="/assets/uploads/2026/12/peterhouse-oar.jpg" alt="Peterhouse oar: winners of the Michell Cup, 3rd Lent and 3rd May boats, with M.C. Salmony at 6" loading="lazy" width="1200" height="498"></a>
-<figcaption>The oar we won with a double bump: Peterhouse, winners of the Michell Cup (I rowed at 6, in the engine room)</figcaption>
+<figcaption>The oar we won with a double bump: Peterhouse, winners of the Michell Cup (I rowed at 6)</figcaption>
 </figure>
 
 ## Work (Age 21-?)
