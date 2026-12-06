@@ -161,7 +161,7 @@ I loved it - except for Goddard, our housemaster, who later became Lord Mayor of
 
 <figure>
 <img src="/assets/uploads/2026/12/kings-computer-foale.jpg" alt="Three King's School boys around an early desktop computer in an open case, a red light showing" loading="lazy" width="620" height="422">
-<figcaption>Trying to get an early (Olivetti?) computer to work, with Michael Foale, later the astronaut, and Graham, who later ended up sleeping under a bridge. Its memory was a twisted wire, storing data in the time a twist took to travel round. The red light shows we did not succeed.</figcaption>
+<figcaption>Trying to get an early (Olivetti?) computer to work, with Michael Foale, later the astronaut (left), and Graham, who later ended up sleeping under a bridge (behind). Its memory, all 240 bytes of it, was a twisted wire, storing data in the time a twist took to travel round. The red light shows we did not succeed.</figcaption>
 </figure>
 
 ## Peterhouse, Cambridge
