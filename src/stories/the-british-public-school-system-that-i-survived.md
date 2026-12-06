@@ -20,63 +20,6 @@ Munich, Germany (just after the last woman was executed in the UK, just around t
 <figcaption>Before school: in Lederhosen, with our boxer</figcaption>
 </figure>
 
-## Education (Age 8-21)
-
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td>Volksschule, München</td>
-<td>see my <a href="/assets/uploads/2026/09/zeugnis-1.jpeg">first school report</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.facebook.com/groups/202377877091151/about/">Boarzell School</a>, Sussex, England</td>
-<td>my <a href="/assets/uploads/2026/09/boarzell-report.jpeg">prep school report</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://kings-association.co.uk/events">King’s School</a>, Canterbury, England<br />
-A/S-Level (Abitur/Baccalaureat) Grade AAAA1.</td>
-<td>(then £166/13/4 per term, now charging £9725 per term – for my son …)<br />
-<a href="/assets/uploads/2026/11/kings-school-canterbury.jpg">This is what the school and we looked like</a></td>
-</tr>
-<tr class="even">
-<td>Trainee at <a href="https://web.archive.org/web/20231206110629/http://www.liedl-lana.de">Liedl</a>, Munich</td>
-<td>(destroyed a few weaving machines there)</td>
-</tr>
-<tr class="odd">
-<td>Working student at <a href="http://www.iabg.de/">Industrieanlagenbetriebsgesellschaft mbH</a></td>
-<td>(didn’t understand satellite pics there)</td>
-</tr>
-<tr class="even">
-<td><a href="http://www.cam.ac.uk/">Cambridge University</a>, <a href="http://www.pet.cam.ac.uk/">Peterhouse</a>, England<br />
-Matriculated, graduated to B.A., later M.A.</td>
-<td>(where a formal hall dinner cost 51p. Now admitting girls. Has produced some <a href="https://web.archive.org/web/20120301035742/http://www.petreans.net/petreans/eminent-petreans">famous</a> people). My daughter is sadly only going to Oxford …</td>
-</tr>
-<tr class="odd">
-<td>Management Course, Downing College Cambridge</td>
-<td></td>
-</tr>
-<tr class="even">
-<td><a href="http://www.tuwien.ac.at/">Technical University of Vienna</a>, Austria</td>
-<td>(went there but did nothing)</td>
-</tr>
-<tr class="odd">
-<td><a href="http://www.lancs.ac.uk/">Lancaster University</a>, England</td>
-<td>(never been there)</td>
-</tr>
-</tbody>
-</table>
-
-Completed education with Ph.D. in Computer Science/Telecommunications  
-Thesis Title: “On OSI-based Transport Systems for Future Applications over High-speed Networks”
-
-Doctor of Philosophy
-
-Doktor der Naturwissenschaften Dr. rer. nat.
-
 ## Boarzell
 
 <img src="/assets/uploads/2026/11/boarzell-house.jpg" class="centre" alt="Boarzell, the school house near Hurst Green in Sussex" loading="lazy" width="762" height="529">
@@ -179,6 +122,63 @@ My Leserbrief (letter to the editor) in the Süddeutsche Zeitung: “Die Privile
 <a href="/assets/uploads/2026/12/peterhouse-oar.jpg"><img src="/assets/uploads/2026/12/peterhouse-oar.jpg" alt="Peterhouse oar: winners of the Michell Cup, 3rd Lent and 3rd May boats, with M.C. Salmony at 6" loading="lazy" width="1200" height="498"></a>
 <figcaption>The oar we won with a double bump: Peterhouse, winners of the Michell Cup (I rowed at 6)</figcaption>
 </figure>
+
+## Education (Age 8-21)
+
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>Volksschule, München</td>
+<td>see my <a href="/assets/uploads/2026/09/zeugnis-1.jpeg">first school report</a></td>
+</tr>
+<tr class="even">
+<td><a href="https://www.facebook.com/groups/202377877091151/about/">Boarzell School</a>, Sussex, England</td>
+<td>my <a href="/assets/uploads/2026/09/boarzell-report.jpeg">prep school report</a></td>
+</tr>
+<tr class="odd">
+<td><a href="https://kings-association.co.uk/events">King’s School</a>, Canterbury, England<br />
+A/S-Level (Abitur/Baccalaureat) Grade AAAA1.</td>
+<td>(then £166/13/4 per term, now charging £9725 per term – for my son …)<br />
+<a href="/assets/uploads/2026/11/kings-school-canterbury.jpg">This is what the school and we looked like</a></td>
+</tr>
+<tr class="even">
+<td>Trainee at <a href="https://web.archive.org/web/20231206110629/http://www.liedl-lana.de">Liedl</a>, Munich</td>
+<td>(destroyed a few weaving machines there)</td>
+</tr>
+<tr class="odd">
+<td>Working student at <a href="http://www.iabg.de/">Industrieanlagenbetriebsgesellschaft mbH</a></td>
+<td>(didn’t understand satellite pics there)</td>
+</tr>
+<tr class="even">
+<td><a href="http://www.cam.ac.uk/">Cambridge University</a>, <a href="http://www.pet.cam.ac.uk/">Peterhouse</a>, England<br />
+Matriculated, graduated to B.A., later M.A.</td>
+<td>(where a formal hall dinner cost 51p. Now admitting girls. Has produced some <a href="https://web.archive.org/web/20120301035742/http://www.petreans.net/petreans/eminent-petreans">famous</a> people). My daughter is sadly only going to Oxford …</td>
+</tr>
+<tr class="odd">
+<td>Management Course, Downing College Cambridge</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="http://www.tuwien.ac.at/">Technical University of Vienna</a>, Austria</td>
+<td>(went there but did nothing)</td>
+</tr>
+<tr class="odd">
+<td><a href="http://www.lancs.ac.uk/">Lancaster University</a>, England</td>
+<td>(never been there)</td>
+</tr>
+</tbody>
+</table>
+
+Completed education with Ph.D. in Computer Science/Telecommunications  
+Thesis Title: “On OSI-based Transport Systems for Future Applications over High-speed Networks”
+
+Doctor of Philosophy
+
+Doktor der Naturwissenschaften Dr. rer. nat.
 
 ## Work (Age 21-?)
 
