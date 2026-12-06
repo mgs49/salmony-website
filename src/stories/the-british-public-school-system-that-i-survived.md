@@ -15,6 +15,11 @@ templateEngineOverride: md
 
 Munich, Germany (just after the last woman was executed in the UK, just around the time the first high-level computer language FORTRAN was invented)
 
+<figure>
+<img src="/assets/uploads/2026/12/lederhosen-and-boxer.jpg" alt="Michael Salmony as a small boy in Lederhosen with the family boxer" loading="lazy" width="662" height="662">
+<figcaption>Before school: in Lederhosen, with our boxer</figcaption>
+</figure>
+
 ## Education (Age 8-21)
 
 <table>
@@ -108,6 +113,11 @@ On television, I starred in “[Gentlemen von der Stange](https://www.youtube.co
 
 Boarzell later became a language school. All that remains is the [Boarzell group on Facebook](https://www.facebook.com/groups/202377877091151/about/).
 
+<figure>
+<img src="/assets/uploads/2026/12/boarzell-dog-revisit.jpg" alt="Michael Salmony being bitten by a dog on the lawn at Boarzell" loading="lazy" width="523" height="765">
+<figcaption>Back at Boarzell years later, the local dog made sure I did not stay long (photo: my wife)</figcaption>
+</figure>
+
 ### The Boarzell QI-Quiz
 
 How well do you know Boarzell? Click a question for the answer.
@@ -157,7 +167,7 @@ My Leserbrief (letter to the editor) in the Süddeutsche Zeitung: “Die Privile
 
 <figure>
 <a href="/assets/uploads/2026/12/peterhouse-oar.jpg"><img src="/assets/uploads/2026/12/peterhouse-oar.jpg" alt="Peterhouse oar: winners of the Michell Cup, 3rd Lent and 3rd May boats, with M.C. Salmony at 6" loading="lazy" width="1200" height="498"></a>
-<figcaption>The oar we won with a double bump: Peterhouse, winners of the Michell Cup (I rowed at 6)</figcaption>
+<figcaption>The oar we won with a double bump: Peterhouse, winners of the Michell Cup (I rowed at 6, in the engine room)</figcaption>
 </figure>
 
 ## Work (Age 21-?)
