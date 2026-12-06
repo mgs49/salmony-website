@@ -139,6 +139,11 @@ Not everyone enjoyed King's. [Somerset Maugham](https://en.wikipedia.org/wiki/W.
 
 I loved it - except for Goddard, our housemaster, who later became Lord Mayor of Oxford.
 
+<figure>
+<img src="/assets/uploads/2026/12/kings-boater.jpg" alt="Michael Salmony in his King's School boater" loading="lazy" width="620" height="633">
+<figcaption>In my King's boater</figcaption>
+</figure>
+
 ## Peterhouse, Cambridge
 
 <figure>
@@ -149,6 +154,11 @@ I loved it - except for Goddard, our housemaster, who later became Lord Mayor of
 My Leserbrief (letter to the editor) in the Süddeutsche Zeitung: “Die Privilegien von Oxford und Cambridge”
 
 [<img src="/assets/uploads/2026/11/sz-leserbrief-oxford-cambridge.jpg" class="centre" alt="Leserbrief in the Süddeutsche Zeitung: Die Privilegien von Oxford und Cambridge" loading="lazy" width="558" height="575">](/assets/uploads/2026/11/sz-leserbrief-oxford-cambridge.jpg)
+
+<figure>
+<a href="/assets/uploads/2026/12/peterhouse-oar.jpg"><img src="/assets/uploads/2026/12/peterhouse-oar.jpg" alt="Peterhouse oar: winners of the Michell Cup, 3rd Lent and 3rd May boats, with M.C. Salmony at 6" loading="lazy" width="1200" height="498"></a>
+<figcaption>The oar we won with a double bump: Peterhouse, winners of the Michell Cup (I rowed at 6)</figcaption>
+</figure>
 
 ## Work (Age 21-?)
 

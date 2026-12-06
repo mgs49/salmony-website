@@ -25,6 +25,11 @@ I starred in “[Gentlemen von der Stange](https://www.youtube.com/watch?v=Ng0fO
 
 Playing the Bishop of Carlisle in Shakespeare’s *Richard II* at King’s School, Canterbury.
 
+<div class="gallery" style="grid-template-columns: repeat(2, minmax(0, 15rem));">
+<figure><img src="/assets/uploads/2026/12/kings-bishop-of-carlisle-1.jpg" alt="Michael Salmony in costume as the Bishop of Carlisle, smiling" loading="lazy" width="450" height="802"></figure>
+<figure><img src="/assets/uploads/2026/12/kings-bishop-of-carlisle-2.jpg" alt="Michael Salmony in costume as the Bishop of Carlisle, wrapped in his cloak" loading="lazy" width="450" height="802"></figure>
+</div>
+
 ## Radio: “Five o’Clock Special”
 
 When I started work in Stuttgart, a producer at Süddeutscher Rundfunk was looking for English speakers, so I spoke various roles in “Five o’Clock Special”, an English-language radio series.
