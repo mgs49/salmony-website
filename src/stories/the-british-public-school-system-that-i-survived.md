@@ -81,6 +81,12 @@ Doktor der Naturwissenschaften Dr. rer. nat.
 
 <img src="/assets/uploads/2026/11/boarzell-house.jpg" class="centre" alt="Boarzell, the school house near Hurst Green in Sussex" loading="lazy" width="762" height="529">
 
+After my first term, my father wrote about it in the Süddeutsche Zeitung: “Wiedersehen mit Michael - Ein- und Seitenblicke in ein englisches Internat” (click to read).
+
+<figure>
+<a href="/assets/uploads/2026/12/sz-wiedersehen-mit-michael.jpg"><img src="/assets/uploads/2026/12/sz-wiedersehen-mit-michael.jpg" alt="Newspaper article in the Süddeutsche Zeitung: Wiedersehen mit Michael - Ein- und Seitenblicke in ein englisches Internat" loading="lazy" width="1800" height="1338"></a>
+</figure>
+
 <div class="gallery">
 
 <figure>
@@ -104,6 +110,10 @@ Doktor der Naturwissenschaften Dr. rer. nat.
 </figure>
 
 </div>
+
+My headmaster spotted it early, in my last Boarzell report. The cartoons did carry on, and ended up as [the cookbook](/cookbook/).
+
+<img src="/assets/uploads/2026/12/boarzell-report-born-cartoonist.jpg" class="centre" alt="Handwritten school report, Art: Michael is a born cartoonist. He gets great enjoyment from his Art and I hope will have good opportunities to carry it on at King's" loading="lazy" width="1000" height="277">
 
 <img src="/assets/uploads/2026/11/kings-scholarship-telegram.jpg" class="centre" alt="Telegram: Michael awarded minor scholarship. Dumbreck" loading="lazy" width="1000" height="223">
 
