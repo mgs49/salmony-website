@@ -49,7 +49,7 @@ In no particular order and also not including films of theatre productions: Faus
 - Monty Python (Holy Grail etc.)
 - Aardman (Wallace & Gromit etc.)
 - Stanley Kubrick (2001, Clockwork Orange, Dr. Strangelove etc.)
-- Peter Sellars (Dr. Strangelove, Mr. Chance etc.)
+- Peter Sellers (Dr. Strangelove, Mr. Chance etc.)
 - Woody Harrelson
 - Maggie Smith
 - Steve Martin (Father of the Bride, LA Story – but no others)
