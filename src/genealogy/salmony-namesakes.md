@@ -48,7 +48,7 @@ my parents now sadly at [Ostfriedhof **Munich**](https://www.muenchen.de/leben/s
 
 <figure>
 <a href="/assets/uploads/2026/01/Gravestone.jpg"><img src="/assets/uploads/2026/01/Gravestone-227x300.jpg" alt="Gravestone of Friedrich Salmony" loading="lazy" width="227" height="300"></a>
-<figcaption>Died just before his 66th birthday - his grave LX-19-76 at Willesden Jewish Cemetry, London</figcaption>
+<figcaption>Died just before his 66th birthday - his grave LX-19-76 at Willesden Jewish Cemetery, London</figcaption>
 </figure>
 
 </div>
@@ -66,7 +66,7 @@ Lived in 28 Landsdowne Terrace, Hemstall Rd, West Hampstead, Middlesex.
 
 <figure>
 <img src="/assets/uploads/genealogy/sebflora.gif" alt="Gravestone" loading="lazy" width="259" height="309">
-<figcaption>Steve’s Grandparents (Address: EI.1c.5/6 <strong>Mannheim</strong> Jewish Cemetry)</figcaption>
+<figcaption>Steve’s Grandparents (Address: EI.1c.5/6 <strong>Mannheim</strong> Jewish Cemetery)</figcaption>
 </figure>
 
 <figure>

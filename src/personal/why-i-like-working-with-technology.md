@@ -17,7 +17,7 @@ Because nothing has changed the world as much
 
 Instead it has been the likes of
 
-**The discovery of fire, the club, flint tools, agriculture, the longbow, motors, gunpowder, the atom bomb,  anesthetics, disinfectant, TV, computers, and genetics** i.e. *technologies* which have fundamentally changed the way we live.
+**The discovery of fire, the club, flint tools, agriculture, the longbow, motors, gunpowder, the atom bomb,  anaesthetics, disinfectant, TV, computers, and genetics** i.e. *technologies* which have fundamentally changed the way we live.
 
 And because technology is fun.
 

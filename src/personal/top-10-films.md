@@ -1,5 +1,5 @@
 ---
-title: "My Top 10 (Well, 25) Favorite Films"
+title: "My Top 10 (Well, 25) Favourite Films"
 layout: page.njk
 section: personal
 permalink: "/personal/top-10-films/"
@@ -48,7 +48,7 @@ In no particular order and also not including films of theatre productions: Faus
 - Clint Eastwood (For a Few Dollars More etc. – not when he became mad in old age)
 - Monty Python (Holy Grail etc.)
 - Aardman (Wallace & Gromit etc.)
-- Stanley Kubrik (2001, Clockwork Orange, Dr. Strangelove etc.)
+- Stanley Kubrick (2001, Clockwork Orange, Dr. Strangelove etc.)
 - Peter Sellars (Dr. Strangelove, Mr. Chance etc.)
 - Woody Harrelson
 - Maggie Smith

@@ -80,7 +80,7 @@ For your viewing pleasure, we bring you this epic production:
 
 - Post Production ………… Michael Grözinger
 
-- Catering & Moral Suport .… Uschi Salmony
+- Catering & Moral Support .… Uschi Salmony
 
 - Flyer Production ……… Florentine Salmony
 
@@ -101,7 +101,7 @@ For your viewing pleasure, we bring you this epic production:
 - With many thanks to:
 - – The Neighbours (who clapped when they heard the explosion)
 - – The Superglue
-- – The Squirel
+- – The Squirrel
 - – The Tree
 - – Bauhaus
 - – The Bomb Shelter

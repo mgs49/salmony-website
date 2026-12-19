@@ -11,7 +11,7 @@ templateEngineOverride: md
 
 ## The Plan
 
-We fly to Japan, see some people already made friends with via e-mail, do a course on japanese cookery, cooking utensils and foodmarkets, take the bullet train, stay in a traditional Ryokan, watch the Kobe famers massaging their beef with sake (which they don’t), see the architecture in Naoshima and then take the trip back visiting some of the greatest hotels in Asia (Architect’s Benesse House, Manila Pearl Farm, Peking Capitalists’ Club)
+We fly to Japan, see some people already made friends with via e-mail, do a course on Japanese cookery, cooking utensils and foodmarkets, take the bullet train, stay in a traditional Ryokan, watch the Kobe farmers massaging their beef with sake (which they don’t), see the architecture in Naoshima and then take the trip back visiting some of the greatest hotels in Asia (Architect’s Benesse House, Manila Pearl Farm, Peking Capitalists’ Club)
 
 ## The Itinerary
 
@@ -32,7 +32,7 @@ Minshuku (\*)
 Benesse House (\*)  
 24/8   Naoshima-Kobe  
 Green Hill Hotel & 6km Water Slide (see below)  
-26/8   Kobe-Toyko  
+26/8   Kobe-Tokyo  
 Grand Palace Hotel
 
 <img src="/assets/uploads/2026/09/japan-kobe-waterslides.jpg" loading="lazy">
@@ -71,7 +71,7 @@ Typical Filipino food, the seafood is particularly good.
 *On Mao’s Trail*
 
 Private residence by leading politicians as their pieds-a-terre of choice.  
-The concubines’ rooms are next to the Chairman’s Suite – they consist almost entirely of beds and are furnished with with antiques from the Qing Dynasty.  
+The concubines’ rooms are next to the Chairman’s Suite – they consist almost entirely of beds and are furnished with antiques from the Qing Dynasty.  
 The Restaurant’s “Zhongnanhai cuisine” includes Mao’s favourite dishes.  
 The stretch limousine that once used to chauffeur Madame Mao is available for the exclusive use of hotel guests – all seven meters of it including red flags, champagne and Russian caviar.
 
@@ -85,7 +85,7 @@ The stretch limousine that once used to chauffeur Madame Mao is available for th
 
 Designed by Tadao Ando in 1992 – the hotel itself is a work of art.  
 More than half is underground.  
-From the air it looks like a giant Fisher-Price toy and is linked to the the galleries of the Naoshime Contempory Art Museum and a Seaside Park with landscape art.  
+From the air it looks like a giant Fisher-Price toy and is linked to the galleries of the Naoshima Contemporary Art Museum and a Seaside Park with landscape art.  
 Huge concrete cylinder with a transom window.  
 The restaurants “Sound of the Ocean” and “Wind between the Pine Trees” serve elaborate Kaiseki cuisine.
 
@@ -99,17 +99,17 @@ Ryokan
 
 **Gora Kadan Ryokan & Yamasa Honjin Minshuku**
 
-A Ryokan is a traditional japanese inn built with traditional materials
+A Ryokan is a traditional Japanese inn built with traditional materials
 
 <img src="/assets/uploads/2026/09/japan-Ryokan1.jpg" loading="lazy">
 
 sleeping on tatami mats,  
 sitting at 1-foot high tables,  
-using japanese steam baths
+using Japanese steam baths
 
 <img src="/assets/uploads/2026/09/japan-Ryokan2.jpg" loading="lazy">  
-(and japanese toilets),  
-eating traditional japanese food  
+(and Japanese toilets),  
+eating traditional Japanese food  
 and having a special etiquette on [how to use a Ryokan](http://www.ryokan.or.jp/how_en.html).
 
 They come from simple [Minshuku](https://web.archive.org/web/20220317042021/http://www.minshuku.jp/english/what.html) (like a home visit, where you get to see how a family lives)

@@ -1,5 +1,5 @@
 ---
-title: "Top 10 Favorite Books"
+title: "Top 10 Favourite Books"
 layout: page.njk
 section: personal
 permalink: "/personal/top-10-books/"
@@ -34,7 +34,7 @@ Special mention in Children’s Category (also for adults):
 
 -  E. Hemingway (“For Whom the Bell Tolls” – and only that one)
 - N. McGregor (“A History of the World in 100 Objects”) – best history of the world (and art, and humans) – podcast was best ever
-- M. Barbery “L’élégance du hérisson” a crypto-intellectual concierge and an upper class kid who wants to commit suicide  are bouleverséd by super elegant japanese man
+- M. Barbery “L’élégance du hérisson” a crypto-intellectual concierge and an upper class kid who wants to commit suicide  are bouleverséd by super elegant Japanese man
 - S. Maugham (e.g. “Moon and Sixpence”, short stories like “The Three Fat Women of Antibes”, “Louise” etc.)
 - PG Wodehouse – all of his books (esp Much Obliged, Jeeves), the adorable audio versions on BBC and that he put the pages of the books he was writing up on his wall – the higher up, the better satisfied he was with the page. He would not release the books until all pages around the room were up to a certain “level”
 - G. Orwell (“1984” – better than Huxley’s “Brave New World” – should really be in Top10)
@@ -53,7 +53,7 @@ Special mention in Children’s Category (also for adults):
 - J. L. Carr (“A Month in the Country”) – slim novel to be read relaxed, reading each sentence twice to savour the prose
 - P. Süskind (“Das Parfüm”)
 - R. L. Stevenson (e.g.“Dr. Jekyll and Mr. Hyde but not Kidnapped) – everything that Poe isn’t
-- D. Eagleman (“Sum”) – Fourty Tales of the Afterlife. Clever ideas by Neuroscientist what Bible could have evolved into
+- D. Eagleman (“Sum”) – Forty Tales of the Afterlife. Clever ideas by Neuroscientist what Bible could have evolved into
 - L. Shriver (“Should we stay or should we go”) – another clever book with alternative endings of life of a couple deciding to kill themselves at 80 … or not
 - A. Burgess (“A Clockwork Orange)
 - J.-W. Goethe (“Faust” – only part I)
@@ -61,13 +61,13 @@ Special mention in Children’s Category (also for adults):
 - J. Boswell (“Life of Johnson”)
 - P. Theroux (the travel books such as “The Happy Isles of Oceania” – and only those)
 - M. Forster (“Have the Men had enough ?”)
-- O. Goldmsith (“The Vicar of Wakefield”)
+- O. Goldsmith (“The Vicar of Wakefield”)
 - A. Isler (“The Prince of West End Avenue”)
 - H. Lee (“To Kill a Mockingbird”)
 
 ### The Non-Fiction Winners
 
-- Painting as a Pasttime, W. Churchill
+- Painting as a Pastime, W. Churchill
 - Big Secrets, W. Poundstone
 - 21 Lessons for the 21st century, N. Harari – never made so many bookmarks in my life
 - All the Secrets of Magic revealed, H. Becker
@@ -81,7 +81,7 @@ Special mention in Children’s Category (also for adults):
 - Hate Mail through the Ages, D. Carroll
 - Pavlov’s Heirs – Classical Psychology Experiments that Changed the Way we View ourselves, S. Schwartz
 - Home Workshop Explosives, Uncle Fester  
-  How to make Nitrogylcerin – in detail
+  How to make Nitroglycerin – in detail
 - The Deep – the extraordinary creatures of the Abyss, Claire Nouvian, and  
   Planktonia, Erich Hoyt  
   The unbelievable life in the deep oceans – great pictures and fascinating facts what we don’t know about our own world

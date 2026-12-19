@@ -29,7 +29,7 @@ Salmony can also be a variant of Salmon. The biblical Salmon, also called Salma(
 **Universität Leipzig**  
 Gesellschaft für Namenkunde e.V.
 
-Eine frühere Form Salomony denkbar. Warscheinlich ist Zusammensetzung aus Personenamen und -y Suffix (lateinisiertes Genitiv). Der Personenname ist Salomon (alttestamentarisch “der Friedliche”), also Nachfahren eines Salomo. Möglich wäre auch das Genitiv des selteneren hebräischen Rufnamens Salmon (“eingehüllt, beschützt, schattig bzw. Kleid, Mantel, Hülle (ist Gott”). Auch eine Ableitung des einst recht gebräuchlichen Vornamens Salman ist denkbar bzw. die Interpretation von Salman als Berufsname zu mittelhochdeutsch sal(e) für “Treuhänder, Vormund, Gewährsmann, Testamentvollstrecker”. Salomon könnte auch aus althochdeutsch salo (“dunkel”) + man gebildet sein.
+Eine frühere Form Salomony denkbar. Wahrscheinlich ist Zusammensetzung aus Personennamen und -y Suffix (lateinisiertes Genitiv). Der Personenname ist Salomon (alttestamentarisch “der Friedliche”), also Nachfahren eines Salomo. Möglich wäre auch das Genitiv des selteneren hebräischen Rufnamens Salmon (“eingehüllt, beschützt, schattig bzw. Kleid, Mantel, Hülle (ist Gott”). Auch eine Ableitung des einst recht gebräuchlichen Vornamens Salman ist denkbar bzw. die Interpretation von Salman als Berufsname zu mittelhochdeutsch sal(e) für “Treuhänder, Vormund, Gewährsmann, Testamentvollstrecker”. Salomon könnte auch aus althochdeutsch salo (“dunkel”) + man gebildet sein.
 
 **Bahlow, Deutsches Namenslexikon**  
 Hessische familiengeschichtliche Vereinigung e.V.
@@ -47,10 +47,10 @@ Patronymic – meaning “son of Solomon”
 
 **Salmony in Arabia**
 
-Many people in Egypt have surname Salmony. People from an Egyptian town near the Lybian border called Saloum are often called Al-Salmony.  
+Many people in Egypt have surname Salmony. People from an Egyptian town near the Libyan border called Saloum are often called Al-Salmony.  
 In Syria people who come from Salamiah are often (nick-)named Salmony. It is a stronghold of Agha Khan supporters.
 
 **Salmony in Vietnam and Korea  
 **
 
-In Korea, young people are called ny adding “y” to the name. Hence, for example, Salmony Nguyễn from Vietnam (the ễ is pronouced just like e), nickname Salmon, calls herself Salmony to be cuter.
+In Korea, young people are called ny adding “y” to the name. Hence, for example, Salmony Nguyễn from Vietnam (the ễ is pronounced just like e), nickname Salmon, calls herself Salmony to be cuter.

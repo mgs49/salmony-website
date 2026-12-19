@@ -1,5 +1,5 @@
 ---
-title: "The tumor in my head I survived"
+title: "The tumour in my head I survived"
 layout: page.njk
 section: personal
 permalink: "/the-tumor-in-my-head-i-survived/"

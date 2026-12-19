@@ -24,7 +24,7 @@ I still want to see:
 - See Bahamas & Bermudas (and wear the pink shorts)
 - Canoeing through Bear glacier Resurrection bay Alaska
 - Faroes?
-- Dubai/Abu Dhabi (depite muggy heat but to [see](http://youtu.be/WLJc-dHnkuw) tallest building (for the moment), do 4WD/quad bike desert race, indoor ice & snow park, artificial palm and world islands, 1446 mud and new marble grand mosques, Ferrari world, tunnel under acquarium, 500m water jets, play Camel-Polo and other craziness)
+- Dubai/Abu Dhabi (despite muggy heat but to [see](http://youtu.be/WLJc-dHnkuw) tallest building (for the moment), do 4WD/quad bike desert race, indoor ice & snow park, artificial palm and world islands, 1446 mud and new marble grand mosques, Ferrari world, tunnel under acquarium, 500m water jets, play Camel-Polo and other craziness)
 - See Oman – the “best” country in the world (run by benevolent dictator)
 - Revisit sea-food buffet at Mandarin Oriental in Manila
 - Cap Verde islands (Caribbean without time zone), Fogo island (hotel in live volcano, turtles of boa vista, lobsters)

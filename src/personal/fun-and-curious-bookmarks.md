@@ -21,7 +21,7 @@ templateEngineOverride: md
 
 ### Useful
 
-- [Toothbrush Subscribtion](http://www.zahbo.de/)
+- [Toothbrush Subscription](http://www.zahbo.de/)
 - US Police/Firemen’s Radio
 - [SSDeV – Lockpicking in Germany](http://www.ssdev.org/)
 - [AmericasDoctor – live chat with doctor](http://www.americasdoctor.com/)
@@ -39,10 +39,10 @@ templateEngineOverride: md
 - [Indoor Flying Saucers](http://www.draganfly.com/)
 - [Uploaded – lads’ mag](http://www.uploaded.com/)
 - [Matchstick Rockets](https://web.archive.org/web/20031209171253/http://mrockets.hypermart.net:80/build.html)
-- [Guiness World Records](http://www.guinnessworldrecords.com/)
+- [Guinness World Records](http://www.guinnessworldrecords.com/)
 - [Personalised Integer and taste-inverting chemical](http://www.freedom-to-tinker.com/)
 - [Bonsai potato](https://web.archive.org/web/20190119215708/http://www.bonsaipotato.com:80/)
-- [Spirograph pancacke](http://boingboing.net/2014/08/11/spirographic-pancakes.html)
+- [Spirograph pancake](http://boingboing.net/2014/08/11/spirographic-pancakes.html)
 
 ### Clever
 
@@ -57,9 +57,9 @@ templateEngineOverride: md
 - [Cambridge University live Coffee Machine](http://www.cl.cam.ac.uk/coffee/coffee.html)
 - [Cats that look like Hitler](http://www.catsthatlooklikehitler.com/)
 - [The Smoking Gun: Celebrities’ conflicts with the law](http://www.thesmokinggun.com/circus/circus.shtml)
-- [Old Bailey medieaval verdicts](http://www.oldbaileyonline.org/forms/formMain.jsp)
+- [Old Bailey medieval verdicts](http://www.oldbaileyonline.org/forms/formMain.jsp)
 - [ex-MI6 employee reveals all](https://web.archive.org/web/20161023050839/http://thebigbreach.com/)
-- [Paranormal equiment](https://web.archive.org/web/20110321124312/http://www.tomsgadgets.com:80/products/categories.aspx?cat1=1)
+- [Paranormal equipment](https://web.archive.org/web/20110321124312/http://www.tomsgadgets.com:80/products/categories.aspx?cat1=1)
 - [Fun with Science and Death](https://web.archive.org/web/20080706141127/http://www.benecke.com/fun.html) (including traffic cone lovers)
 - [Campervan](https://web.archive.org/web/20181121155707/https://www.gogomobil.net/) (should someone want to do this strange type of holiday)
 

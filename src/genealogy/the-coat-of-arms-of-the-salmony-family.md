@@ -19,7 +19,7 @@ Per chevron gules and sable a chevron vaire between in chief two lions rampant d
 
 A mount vert thereon issuant out of six park pales or a demi lion double-queued gules holding between the paws a bezant charged with an ermine spot.
 
-If you don’t undertand any of this consult a [heraldry glossary](https://web.archive.org/web/20220703212704/http://www.heraldica.org/cgi-bin/translat.pl) (clue: or doesn’t mean or, it means gold – obviously …)
+If you don’t understand any of this consult a [heraldry glossary](https://web.archive.org/web/20220703212704/http://www.heraldica.org/cgi-bin/translat.pl) (clue: or doesn’t mean or, it means gold – obviously …)
 
 #### Motto:
 

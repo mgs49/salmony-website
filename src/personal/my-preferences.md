@@ -19,7 +19,7 @@ templateEngineOverride: md
 
 **Frivolous Interests:** [Art](/personal/the-culture-vulture-page/), Literature (see my [top 10 books](/personal/top-10-books/)), Food, [Travel](/personal/travels/), Computing, Bridge, [Horrifying deep sea creatures](http://www.blueworldaquariums.com/blog/2010/10/horrifying-deep-sea-creatures/), [Beautiful deep sea creatures](http://www.press.uchicago.edu/books/nouvian/nouvian_gallery.html), [Classical music](/personal/the-culture-vulture-page/#classmus), [Theatre](/my-theatre-likes/), [Film](/personal/top-10-films/), modern Dance (Pina Bausch, [Sidi Larbi Cherkaoui](https://www.youtube.com/watch?v=JNHMrSh4XB4), [Hussein Chalayan](https://www.youtube.com/watch?v=srm1ojaHQsU), etc),  [Technology & Money](/personal/why-i-like-working-with-technology/) …
 
-**Favourite Animals:** [Octopus](https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html) (nine brains, camouflage, walking to jet propulsion, blue blodd, colour change …), Chameleon (because of the feet, the long sticky tongue, the independently revolving eyes, and OK, because it can change colour). Also like hippos (because the ears spin when they surface), how a lizard eats, tucans, spiders and scorpions …
+**Favourite Animals:** [Octopus](https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html) (nine brains, camouflage, walking to jet propulsion, blue blood, colour change …), Chameleon (because of the feet, the long sticky tongue, the independently revolving eyes, and OK, because it can change colour). Also like hippos (because the ears spin when they surface), how a lizard eats, toucans, spiders and scorpions …
 
 **Favourite Designers:** Montblanc, Porsche Design (for cars, more the 280SL from Mercedes, sorry Markus), Polo Ralph Lauren, Apple, Ferragamo ties, Interlübke
 
@@ -65,7 +65,7 @@ You might also want to see … [What I lust for](/personal/what-i-lust-for/)
     (both of the above caused by turbo-capitalism)
 3.  social media (puréeing all minds, teen suicides, uprisings)  
     (which lead to rise of autocrats/populists)
-4.  future of europe (leading in more than handbags, regulation)
+4.  future of Europe (leading in more than handbags, regulation)
 5.  factory farming
 6.  plastics
 7.  online identity – the new battleground

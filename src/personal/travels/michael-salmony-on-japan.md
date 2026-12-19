@@ -51,7 +51,7 @@ and because we like sushi
 
 <img src="/assets/uploads/2026/09/japan-Japonlymap.jpg" loading="lazy">
 
-Because we **like**: the culture, wood prints, bamboo forests, ikebana, stone walls with moss on them, gleaming swords, striving for perfection in all things, ryokan, harakiri, gardens, lacquerware, no tipping, bonsai, [bonkei](https://fr.pinterest.com/pin/569635052875747095/) (where bonsai aer embedded in a landscape), netsuke, courtesy, respect for privacy, veneration of old age, pride in work, sense of beauty (also in everyday things), calligraphy, politeness, shinkansen, kimonos, origami, ceramics, white-gloved escalator attendants, mix of natural and artificial, kintsugi (west: when you repair something you try to make it as good as new, here you make it better! … related to wonderful concept of wabi-sabi “beauty in imperfection”), anti-americanism (understandable after Hiroshima, I suppose), gift wrapping and, of course, the food (kobe beef, sushi prepared using the principles of “ichi motsu zen shoku”- “one item, consumed entirely” i.e. use fish/veg etc. totally, and without waste and “washoku” – harmonious combination of colours, textures, flavours, cooking methods, Tokyo has 191 Michelin Stars – more than any other city etc.)
+Because we **like**: the culture, wood prints, bamboo forests, ikebana, stone walls with moss on them, gleaming swords, striving for perfection in all things, ryokan, harakiri, gardens, lacquerware, no tipping, bonsai, [bonkei](https://fr.pinterest.com/pin/569635052875747095/) (where bonsai aer embedded in a landscape), netsuke, courtesy, respect for privacy, veneration of old age, pride in work, sense of beauty (also in everyday things), calligraphy, politeness, shinkansen, kimonos, origami, ceramics, white-gloved escalator attendants, mix of natural and artificial, kintsugi (west: when you repair something you try to make it as good as new, here you make it better! … related to wonderful concept of wabi-sabi “beauty in imperfection”), anti-Americanism (understandable after Hiroshima, I suppose), gift wrapping and, of course, the food (kobe beef, sushi prepared using the principles of “ichi motsu zen shoku”- “one item, consumed entirely” i.e. use fish/veg etc. totally, and without waste and “washoku” – harmonious combination of colours, textures, flavours, cooking methods, Tokyo has 191 Michelin Stars – more than any other city etc.)
 
 Also like the **corporate values** (refreshingly different to American):
 
@@ -179,7 +179,7 @@ pride in perfection up to the detail</td>
 </tr>
 <tr class="odd">
 <td>Death through overwork</td>
-<td>Karooshi</td>
+<td>Karoshi</td>
 </tr>
 <tr class="even">
 <td>To look worse after a haircut than before</td>
@@ -263,7 +263,7 @@ pride in perfection up to the detail</td>
 \*1 note that the “u” is sometimes pronounced  
 \*2 and sometimes it isn’t
 
-\*3 three of dozens of levels of politeness. In an otherwise wonderfully simple language (no genders, no declinations, not even plurals !) they have added enormous complexity by distinguishing linguistically whether a man or a woman is speaking, whether the person spoken to is a man or a woman, a superiour to an inferiour, an old person to a young one etc.. That and the amazing writing (3 alphabets in parallel !) make sure any simplicity is entirely removed.  
+\*3 three of dozens of levels of politeness. In an otherwise wonderfully simple language (no genders, no declinations, not even plurals !) they have added enormous complexity by distinguishing linguistically whether a man or a woman is speaking, whether the person spoken to is a man or a woman, a superior to an inferior, an old person to a young one etc.. That and the amazing writing (3 alphabets in parallel !) make sure any simplicity is entirely removed.  
 <span id="japidentity"></span>
 
 ## The Identity
@@ -276,11 +276,11 @@ Two facts explain a lot:
 - In Western cultures we see initiative, individualism, having a strong personal opinion etc. as showing a strong character – in Japan that is considered a sign of weakness !  
   Instead the social goal is to subordinate oneself to the group, hence  
   – little crime (group sticks together – some say this comes from rice growing where the community needs to share the water together and hence breeds cooperative culture)  
-  – Hence Tokyo has the lowest violent crime stistiscs, lowest homicide in the world  
+  – Hence Tokyo has the lowest violent crime statistics, lowest homicide in the world  
   – Hence children under 10 routinely travel alone across Tokyo to school  
   – better at science than arts subjects (e.g. philosophy – where you need an opinion …)  
   – you never discover your bosses name (he remains *tencho*)  
-  – the buddhist monk will get out of his mercedes to go to a red-light district bar (no consistent individual in the western sense – but “one man in his life plays many parts”)
+  – the Buddhist monk will get out of his Mercedes to go to a red-light district bar (no consistent individual in the western sense – but “one man in his life plays many parts”)
 
 <span id="japcurio"></span>
 
@@ -290,7 +290,7 @@ Two facts explain a lot:
 – signs are everywhere: like in a socialist country: “let us avoid rubbish !” but also as the ultimate nanny state “please do not kill yourself during the rush hour”  
 – do not look people in the eye (provocative), do not shake hands (avoid contact)  
 – it is better to be a foreigner than a local in Japan (we are indulged, are not expected to conform – but benefit from the advantages of everything working, politeness, cleanliness etc.)  
-– religion is eclectic/pick&mix: e.g. celebrate birth with shinto ceremony, have christian wedding and then buddhist funeral. When government did a poll, adding up the adherents to religious groups gave 2x the population  
+– religion is eclectic/pick&mix: e.g. celebrate birth with Shinto ceremony, have Christian wedding and then Buddhist funeral. When government did a poll, adding up the adherents to religious groups gave 2x the population  
 – 13 million people live in Tokyo, 21 million in greater Tokyo, 4.4 million people go through Shinjuku station a day  
 – due to paucity of space, lack of cellars/attics due to earthquakes/tornadoes/torrential rain – spare stuff is spread around the houses’ environs  
 – suitcases are *rented* so as not to fill house  
@@ -302,8 +302,8 @@ Two facts explain a lot:
 – pointing with flat of hand – see here for other [Japanese hand gestures](/personal/travels/michael-salmony-on-japan/japanese-hand-gestures/)  
 – impolite to blow your nose in public  
 – “heavy burden” husbands (who flop drunk on wife’s doorstep at night)  
-– “christmas cake” women (who wants one after 24th?)  
-– sararymen  
+– “Christmas cake” women (who wants one after 24th?)  
+– salarymen  
 – “inemuri” spontaneous sleeps  
 – adults reading manga/watching anime- love and capsule hotels  
 – “giri (obligation)-choco (chocolate)” as opposed to “honmei (prospective winner)-choco” given from women to men on Valentine’s day  
@@ -333,7 +333,7 @@ Here follow the *Crudities*, those hastily consumed and as yet undigested morse
 | squeaky clean              | and orderly people, streets, transport, bank notes, …                                                                                                 |
 | polite                     | 90 degree bowing and handing things with two hands                                                                                                    |
 | safe                       | even for women at midnight in parks, for tiny children unaccompanied across town, or for the tourist who leaves anything behind (he will get it back) |
-| no tourists                | not even Germans or Americans (but increasingly more are discovering this wonderful country and Rugby2019 and Oympics2020 may really change this)     |
+| no tourists                | not even Germans or Americans (but increasingly more are discovering this wonderful country and Rugby2019 and Olympics2020 may really change this)     |
 | slim beautiful people      | especially while young                                                                                                                                |
 | great air-con              | not too cold, totally pervasive                                                                                                                       |
 
@@ -361,7 +361,7 @@ see [update](https://japhiking.tumblr.com/post/184612003908/japan-what-is-greatc
 </colgroup>
 <tbody>
 <tr class="odd">
-<td>you will never be invited to a japanese home</td>
+<td>you will never be invited to a Japanese home</td>
 <td>they even have an official home visit programme !</td>
 </tr>
 <tr class="even">
@@ -370,7 +370,7 @@ see [update](https://japhiking.tumblr.com/post/184612003908/japan-what-is-greatc
 </tr>
 <tr class="odd">
 <td>language difficulty</td>
-<td>everything very clearly signed in english and people very friendly and helpful – much less problems travelling than in Munich’s MVV</td>
+<td>everything very clearly signed in English and people very friendly and helpful – much less problems travelling than in Munich’s MVV</td>
 </tr>
 <tr class="even">
 <td>technophilia</td>
@@ -405,7 +405,7 @@ Tea Ceremony is popular as a hobby, however</td>
 – why does a nation so devoted to aesthetics have all their towns so incredibly ugly?  
 (Answer: Japan grew from 75 to 175 million in 100 years, Japanese are better at details than the grand schemes)
 
-– where do the English habits of driving on the left, tucking sheets in,scones, .co.jp, admiration of transitory values, non-explictit communication, self-deprecation, complex social conventions and cucumber sandwiches come from?  
+– where do the English habits of driving on the left, tucking sheets in,scones, .co.jp, admiration of transitory values, non-explicit communication, self-deprecation, complex social conventions and cucumber sandwiches come from?  
 (Speculation: from William Adams, the last foreign samurai in 17th century – originally from Cornwall – a Shogun adviser)
 
 **Every trip will be  an ichi-go ichi-e (“once in a lifetime”) holiday  
@@ -459,8 +459,8 @@ Both are
 – both have an ethos of staying power in the face of adversity:  
 \* UK: stiff upper lip, stay calm and carry on, mustn’t grumble, Blitz spirit, do your duty (more in Victorian times than now …)  
 \* Japan: gambatte kudasai  
-– A British woman (who never went to Japan) saved Nori (and hence Suschi) https://www.mub.eps.manchester.ac.uk/science-engineering/2019/03/04/mother-of-the-sea-how-kathleen-drew-baker-saved-sushi/  
-– A British man who saved Cherry Treees (by sending seeds in potatoes) and hence Sakura https://www.theguardian.com/books/2019/mar/14/cherry-ingram-naoko-abe-review-englishman-saved-japans-blossoms
+– A British woman (who never went to Japan) saved Nori (and hence Sushi) https://www.mub.eps.manchester.ac.uk/science-engineering/2019/03/04/mother-of-the-sea-how-kathleen-drew-baker-saved-sushi/  
+– A British man who saved Cherry Trees (by sending seeds in potatoes) and hence Sakura https://www.theguardian.com/books/2019/mar/14/cherry-ingram-naoko-abe-review-englishman-saved-japans-blossoms
 
 Some of these similarities differ in extent (e.g. in UK the women also drink a lot, in Japan the tea is green) and some differences are being eroded over time (e.g. UK has now become a foodie nation after a grim past)
 
@@ -490,7 +490,7 @@ Sterben lernen auf Japanisch, Milena Flašar
 – if you lose your lust for Sushi, you are on your way to death, Happiness = Reality – Desires, Hokusai “nothing I produced before the age of 70 is worthy of note … when I am 90 I will get closer to the essence” and more thoughts on mortality
 
 Lost Japan, Alex Kerr  
-– fab book on abandonend houses, art, Japan vs China, etc by American (but v cultured) living in Japan
+– fab book on abandoned houses, art, Japan vs China, etc by American (but v cultured) living in Japan
 
 Zeit für Japan, Gert Anhalt  
 – the non-standard guide to Japan
@@ -499,7 +499,7 @@ Love, Fight, Feast – Japanese Narrative Art
 – Melanie Trede et al coffee table book on the Rietberg Exhibition
 
 The book of tea – Kabuzo Okakura  
-The authority for the West when Japan openend up
+The authority for the West when Japan opened up
 
 Noma in Kyoto  
 – how best of food between continents meet
@@ -525,11 +525,11 @@ super useful booklet of what to see, eat, quirky hints – even if not going by 
 Eine Heldin Reist – Dorris Dörrie  
 charming account of a lover and insider on meeting Japan
 
-200 Proverbes Japnonais  
+200 Proverbes Japonais  
 Schmalspurpsychologie for Japan and French fans (like me)
 
 Kana Pict-O-Graphix  
-ho to remember Katagana and Hiragana signs with cartoon associations
+how to remember Katakana and Hiragana signs with cartoon associations
 
 Things Japanese, Basil Hall Chamberlain  
 – “Dictionary” explaining customs in Japan just after opening up. Also revealing on what Victorians thought about women (“silly”)
@@ -571,12 +571,12 @@ Samurai oder von der Würde des Scheiterns – Ivan Morris
 – 600 dense pages for smart-alecs to teach me what Japanese culture is really about (but failing nobly is indeed a core Japanese value, of course, unlike Hollywood’s eternal happy ends)
 
 Ich nannte ihn Krawatte, Milena Michiko Flasar  
-– a hikikomori (isolated teem at home) meets salaryman who lost his job (and can’t tell his wife) – nice idea of two isolated dysfuntionals meeting in park bench, but not that good
+– a hikikomori (isolated teem at home) meets salaryman who lost his job (and can’t tell his wife) – nice idea of two isolated dysfunctionals meeting in park bench, but not that good
 
 Haiku – Gedichte aus fünf Jahrhunderten, Reclam  
 – lovely collection of poems from Basho to modern
 
-Ikigai – the essential japanese way to finding your purpose in life, Ken Mogi  
+Ikigai – the essential Japanese way to finding your purpose in life, Ken Mogi  
 Not always accurate/believable but many interesting insights in the culture
 
 Tokyo, Monocle Travel Guide  
@@ -587,10 +587,10 @@ Tokyo Now & Then – an explorer’s guide, Paul Waley
 
 Noh adaptation of Shakespeare – Kuniyoshi Ueda  
 – really wacky: Hamlet as Noh (two or five scene version, or as one man play), Othello as English&Japanese Haiku – with instructions where to dance and stomp foot on traditional stage, what Noh mask Desdemona wears and how she holds her fan, at what syllable to beat the taiko drum in “to be or not to be is \*not\* the question” and much more.  
-“Hamlet exits via the the hashigakari, doing komawari and ashibyoshi movement as a final display of his decisiveness”
+“Hamlet exits via the hashigakari, doing komawari and ashibyoshi movement as a final display of his decisiveness”
 
 Unuseless Japanese Inventions, Kenji Kawakami  
-– Cindogu – elaborate or unconventional solutions to non-pressing problems
+– Chindogu – elaborate or unconventional solutions to non-pressing problems
 
 Die 101 wichtigsten Fragen – Japan, Coulmas/Stalpers  
 – amazingly informative – even if you think you know a bit about Japan
@@ -617,12 +617,12 @@ Kanji Pictographix, Michael Rowley
 – mnemonics for jap. characters – which are harder to remember than the character
 
 70 Japanese Gestures  
-– how to say “your underwear is showing” without speaking japanese
+– how to say “your underwear is showing” without speaking Japanese
 
 Mokusei !, Cees Nooteboom  
 – love story showing insider knowledge of jap. society – but slow
 
-Weltgeschichte – Das Japanische Kaisserreich  
+Weltgeschichte – Das Japanische Kaiserreich  
 – history of Japan from Jomo to the 1960s. All the facts and history the boring way
 
 Forms of Japan, Michael Kenna, Prestel  
@@ -731,7 +731,7 @@ Merian Japan 2010
 – more useful hints for the traveller
 
 Merian Tokyo und Japan Dezember 1992  
-– “enorme Schulden … größte Spekualtion der Wirtschaftsgeschichte … mittels Buchwertexplosion reicher gerechnet … nun geplatzt … Verzerrung der Einkommensverteilung dort Gesellschaft zu destabilisieren …gewaltiges Kunstkapital … Geld beliebig vermehrbar … Finanazapparat über Nach zu einer Krisenbranche … “Casino-Kapitalismus” … der Steuerzahler wird die Zeche zahlen”  
+– “enorme Schulden … größte Spekulation der Wirtschaftsgeschichte … mittels Buchwertexplosion reicher gerechnet … nun geplatzt … Verzerrung der Einkommensverteilung dort Gesellschaft zu destabilisieren …gewaltiges Kunstkapital … Geld beliebig vermehrbar … Finanzapparat über Nach zu einer Krisenbranche … “Casino-Kapitalismus” … der Steuerzahler wird die Zeche zahlen”  
 – sounds familiar ? The above is based on events “in der zweiten Hälfte der achtziger Jahre” – so 1987, not 2008 – but twenty years before: toujours la même chose with the bankers …
 
 Mondtränen, Bürohelden und Küchengerüchte, Schmitt  
@@ -747,7 +747,7 @@ Taishita koto nai jinsei, Helga Sentivany
 – talks with aged Japanese ladies
 
 Railway Timetable, JR Group  
-– indespensable for the Rail Pass user
+– indispensable for the Rail Pass user
 
 Inemuri – wie die Japaner schlafen, Brigitte Steger  
 – academic treatise on the instant nap/meditation at work
@@ -756,7 +756,7 @@ Zehn, Franka Potente
 – nice, but not special (surprising author, though), short stories on everyday life in Japan
 
 In Praise of Shadows, Junichiro Tanizaki  
-– 1886 author gently reminding that one should not emulate Westerns, that laquer should be seen in the dusk and that the Japanese toilet truly is a place of spiritual repose
+– 1886 author gently reminding that one should not emulate Westerners, that lacquer should be seen in the dusk and that the Japanese toilet truly is a place of spiritual repose
 
 The Thousand Autumns of Jacob de Zoet, David Mitchell  
 – delightful story of Dejima (the Dutch trading colony outside Japan before the country’s opening)
@@ -768,7 +768,7 @@ The Chrysanthemum and the Sword, Ruth Benedict
 – Classic on Japanese obligations/debts/favours owed/reciprocated etc (on, chu, ko, giri, jin – see table in p. 116)
 
 The Hare with the Amber Eyes, Edmund de Waal  
-– Delightful book about the inheritance of a Nestuke collection through a Jewish/Viennese family. Observes the “obsessive search for perfection” that lies behind everything the Japanese do, including spending months on making a single Netsuke.
+– Delightful book about the inheritance of a Netsuke collection through a Jewish/Viennese family. Observes the “obsessive search for perfection” that lies behind everything the Japanese do, including spending months on making a single Netsuke.
 
 Shogun, James Clavell  
 – Classic so-so novel on how a Westerner became a Japanese warrior
@@ -786,7 +786,7 @@ Tokyo Vice, Jake Adelstein
 – American reporter who worked with Japanese police so-so on Yakuza
 
 Memoirs of a Geisha, Arthur Golden  
-– Fascinating insights into traditional world of Gion distric/Geisha and Japanese views (Japanese men feel about a woman’s neck and throat the same way that Westeners feel about womens’ legs – hence low kimono collars, neck paint “sanbon-ashi”), customs (e.g. obi tied in front = prostitute, because too much bother taking it off all night if tied at back. A proper Geisha instead has a Danna – a rich keeper), “en” is a lifetime karmic bond between two people etc
+– Fascinating insights into traditional world of Gion district/Geisha and Japanese views (Japanese men feel about a woman’s neck and throat the same way that Westerners feel about women’s legs – hence low kimono collars, neck paint “sanbon-ashi”), customs (e.g. obi tied in front = prostitute, because too much bother taking it off all night if tied at back. A proper Geisha instead has a Danna – a rich keeper), “en” is a lifetime karmic bond between two people etc
 
 Netsuke – The Prince Takamado Collection, Tokyo National Museum  
 – Beautiful largely modern Netsuke

@@ -15,7 +15,7 @@ templateEngineOverride: md
 
 This highly complicated chart aims to show a simple concept. There is a “good” area where the amount of free time is adequate as is the amount of spare cash. This, however, is only a small area of the total possible spectrum.
 
-Indeed most people find themselves in an area where the amount of free time is sorely inadquate – as is the amount of spending money. Other bad areas are when there is lots of spare time but maybe even less than zero free cash (unemployed and in debt), or too much money or spare time (yes, these are, I assume, problem areas too).
+Indeed most people find themselves in an area where the amount of free time is sorely inadequate – as is the amount of spending money. Other bad areas are when there is lots of spare time but maybe even less than zero free cash (unemployed and in debt), or too much money or spare time (yes, these are, I assume, problem areas too).
 
 The thing to note is that career pressures from your boss, your wife<sup>†</sup>, society etc. tend to push you through the good zone (into stress etc.) but many people either disqualify themselves before they enter it, or – after entering it – forget about the meaning of life at work and continue into an area of heart attacks, worries and excessive stress.
 

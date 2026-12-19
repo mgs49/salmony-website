@@ -133,7 +133,7 @@ templateEngineOverride: md
 
 <figure>
 <img src="/assets/uploads/2019/01/tinguely.jpg" loading="lazy" width="97" height="100">
-<figcaption>Tinquely</figcaption>
+<figcaption>Tinguely</figcaption>
 </figure>
 
 <figure>
@@ -153,7 +153,7 @@ templateEngineOverride: md
 
 <figure>
 <a href="/assets/uploads/2021/08/JCC-scaled.jpg"><img src="/assets/uploads/2021/08/JCC-300x298.jpg" class="left" loading="lazy" width="300" height="298"></a>
-<figcaption>John Cooper Clarke: promote the Beaudelarian principle of idleness – do nothing but still contribute to the general wellbeing of mankind</figcaption>
+<figcaption>John Cooper Clarke: promote the Baudelairean principle of idleness – do nothing but still contribute to the general wellbeing of mankind</figcaption>
 </figure>
 
 <figure>

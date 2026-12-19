@@ -51,7 +51,7 @@ English (& French) speaking:
 - Claire Brownell, Future of finance reporter
 - Andrew Whiffin, Journalist at the Financial Times
 
-Deutschssprachig:
+Deutschsprachig:
 
 - \*\*Florian Müller, FT Frankfurt Correspondent
 - \*\*Olaf Storbeck, Financial Times Frankfurt Bureau Chief
