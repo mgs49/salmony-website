@@ -196,21 +196,19 @@ For more of these see [WebMuseum: Famous Paintings exhibition](http://sunsite.u
 “The angels play Beethoven for the greater glory of God  
 – for their own enjoyment they play Mozart”
 
-**Classical:** really only the classical classics - Bach, Handel, Vivaldi, Haydn, Mozart, Beethoven, Mendelssohn, Brahms, Tchaikovsky, Wagner, Mahler, Rachmaninov, Debussy, Saint-Saëns, Satie, Poulenc, Shostakovich, Liadov, Villa-Lobos … Schubert only the Winterreise. Of the moderns only Philip Glass, and of him only Akhnaten.
+**Classical:** really only the classical classics - Bach, Beethoven, Mozart, Handel, Haydn, Tchaikovsky … Brahms and Mendelssohn only the violin concertos played by Anne-Sophie Mutter; Schubert only the Winterreise. Of the moderns only Philip Glass, and of him only Akhnaten.
 
-**Favourite artists:** Ian Bostridge and Anne-Sophie Mutter above all; also Alfred Brendel, Glenn Gould, Vladimir Horowitz, Ivo Pogorelich, Daniel Barenboim, Mstislav Rostropovich, Cecilia Bartoli, Emma Kirkby, Kiri Te Kanawa, Maria Callas …
+**Favourite artists:** Brendel, Ian Bostridge, the young Anne-Sophie Mutter, the old Vladimir Horowitz, the young Ivo Pogorelich, Daniel Barenboim, Mstislav Rostropovich, Cecilia Bartoli, Emma Kirkby, Glenn Gould's Goldberg variations …
 
 **Opera:** really only Rigoletto, Don Giovanni and Tannhäuser.
 
 **Before I die** I would love to hear Tallis’s Spem in alium performed live in the full version for 40 voices (eight choirs of five).
 
-To listen to these go to [Classical MIDI Archives](http://www.prs.net/midi.html)
-
-**Musicals:** The Blues Brothers, The Rocky Horror Show, Cabaret, Bugsy Malone, Chicago, Gilbert & Sullivan, Amadeus - definitely not Gershwin (or any other American musical), and nothing by Lloyd Webber.
+**Musicals:** only Blues Brothers, Rocky Horror Show, Cabaret, Bugsy Malone, Chicago, all Gilbert & Sullivan, Amadeus - definitely not Gershwin (or any other American musical), and nothing by Andrew Lloyd Webber.
 
 **Pop and rock:** above all Pink Floyd and the Rolling Stones; also the Beatles, Queen, The Who, Bob Dylan, Simon & Garfunkel, Leonard Cohen, Cat Stevens, John Lennon, Elton John, Elvis Presley, Otis Redding, Bob Marley, Eric Clapton, Dire Straits, Santana, T. Rex, Tom Petty, Bon Jovi, Lenny Kravitz, Red Hot Chili Peppers, Blur, Randy Newman, Marius Müller-Westernhagen …
 
-**Blues (not Jazz):** the Blues Brothers, Blind Willie Johnson, B.B. King, J.B. Lenoir, Taj Mahal …
+**Blues:** only really deep, sad blues like Blind Willie Johnson, J.B. Lenoir, Taj Mahal … none of that Jazz stuff.
 
 ## My hates in music
 
@@ -220,4 +218,4 @@ The “music” played by throwing forks into a grand piano (e.g. Stockhausen)
 
 ## Dance?
 
-Modern Dance (Pina Bausch, Sidi Larbi Cherkaoui etc) yes ! – classical ballet – no!
+Modern Dance ([Pina Bausch](https://www.pinabausch.org/), [Sidi Larbi Cherkaoui](https://www.east-man.be/en/35/), [Hussein Chalayan](https://designmuseum.org/designers/hussein-chalayan) etc) yes ! – classical ballet – no!
