@@ -47,7 +47,7 @@ You might also want to see … [What I lust for](/personal/what-i-lust-for/)
 <img src="/assets/uploads/2019/01/hectic.gif" loading="lazy" width="236" height="175">
 </figure>
 
-- **Food:** peppers, olives, coconuts, meat with fruit, aniseed, celery, raw carrots, fennel, radishes, cardamon (hear how I feel about these below)
+- **Food:** peppers, coconuts, meat with fruit (e.g. duck à l’orange - though Preiselbeeren with venison are fine; I like meat and love fruit, just separately), aniseed, celery, raw carrots, fennel, radishes, cardamom, kimchi (hear how I feel about these below)
 
 <audio controls preload="none" src="/assets/uploads/2019/01/bucket.wav">
 </audio>
