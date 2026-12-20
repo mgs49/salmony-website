@@ -166,6 +166,8 @@ templateEngineOverride: md
 <figcaption>All things Japanese (Kirie, Netsuke, etc etc)</figcaption>
 </figure>
 
+Also the photography of [Helmut Newton](https://newton-foundation.org/en/).
+
 For more of these see [WebMuseum: Famous Paintings exhibition](http://sunsite.unc.edu/wm/paint/) or [Art “Artchive”](https://www.artchive.com/).
 
 ## My dislikes in art
@@ -194,12 +196,21 @@ For more of these see [WebMuseum: Famous Paintings exhibition](http://sunsite.u
 “The angels play Beethoven for the greater glory of God  
 – for their own enjoyment they play Mozart”
 
-Other classical classic: Brahms, Vivaldi, Tchaikovsky, Wagner  …  
-Opera really only Wagner (esp Tannhäuser), Mozart (esp Don Giovanni), Verdi (Rigoletto only) … not keen on Musicals (except 1920’s) …
+**Classical:** really only the classical classics - Bach, Handel, Vivaldi, Haydn, Mozart, Beethoven, Mendelssohn, Brahms, Tchaikovsky, Wagner, Mahler, Rachmaninov, Debussy, Saint-Saëns, Satie, Poulenc, Shostakovich, Liadov, Villa-Lobos … Schubert only the Winterreise. Of the moderns only Philip Glass, and of him only Akhnaten.
 
-To listen to these go to [Classical MIDI Archives](http://www.prs.net/midi.html)
+**Favourite artists:** Ian Bostridge and Anne-Sophie Mutter above all; also Alfred Brendel, Glenn Gould, Vladimir Horowitz, Ivo Pogorelich, Daniel Barenboim, Mstislav Rostropovich, Cecilia Bartoli, Emma Kirkby, Kiri Te Kanawa, Maria Callas …
 
-Other classical pop: Rolling Stones, Pink Floyd, Blues (not Jazz) …
+**Opera:** really only Rigoletto, Don Giovanni and Tannhäuser.
+
+**Before I die** I would love to hear Tallis’s Spem in alium performed live in the full version for 40 voices (eight choirs of five).
+
+To listen to these go to [Classical MIDI Archives](http://www.prs.net/midi.html)
+
+**Musicals:** The Blues Brothers, The Rocky Horror Show, Cabaret, Bugsy Malone, Chicago, Gilbert & Sullivan, Amadeus - definitely not Gershwin (or any other American musical), and nothing by Lloyd Webber.
+
+**Pop and rock:** above all Pink Floyd and the Rolling Stones; also the Beatles, Queen, The Who, Bob Dylan, Simon & Garfunkel, Leonard Cohen, Cat Stevens, John Lennon, Elton John, Elvis Presley, Otis Redding, Bob Marley, Eric Clapton, Dire Straits, Santana, T. Rex, Tom Petty, Bon Jovi, Lenny Kravitz, Red Hot Chili Peppers, Blur, Randy Newman, Marius Müller-Westernhagen …
+
+**Blues (not Jazz):** the Blues Brothers, Blind Willie Johnson, B.B. King, J.B. Lenoir, Taj Mahal …
 
 ## My hates in music
 
